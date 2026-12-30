@@ -2,7 +2,7 @@
 
 Mappe dell'Italia da usare senza connessione, divise in zone di un grado per lato.
 
-I file sono nelle [versioni pubblicate](../../releases). Il nome di una zona è la longitudine e la latitudine del suo angolo a sud-ovest: `11_43.zip` va da 11° a 12° est e da 43° a 44° nord, e comprende Firenze.
+I file sono nella cartella che porta la data della versione. Il nome di una zona è la longitudine e la latitudine del suo angolo a sud-ovest: `11_43.zip` va da 11° a 12° est e da 43° a 44° nord, e comprende Firenze.
 
 Ogni zona contiene:
 
@@ -11,7 +11,7 @@ Ogni zona contiene:
 - `search.db`: vie, numeri civici e luoghi utili, in un archivio SQLite
 - `roads/`: la rete stradale per calcolare i percorsi con Valhalla
 
-`base.zip` contiene tutta l'Italia con meno dettaglio. `index.json` elenca le zone, con la dimensione e l'impronta SHA-256 di ogni file.
+`index.json` elenca le zone, con la dimensione e l'impronta SHA-256 di ogni file.
 
 Le zone di una versione vanno usate insieme: la rete stradale di una continua in quella accanto.
 
